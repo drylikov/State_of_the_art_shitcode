@@ -479,7 +479,7 @@ This is satire. Do the exact opposite of everything above. If your codebase alre
 
 ## License
 
-[MIT](LICENSE) © 2026 [Denis Rylikov](https://github.com/drylikov)
+[MIT](LICENSE) © [Denis Rylikov](https://github.com/drylikov)
 
 ---
 
