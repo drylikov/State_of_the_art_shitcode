@@ -1,5 +1,7 @@
 # 💩 State of the art shitcode
 
+
+<a href="https://github.com/drylikov/NextGram/actions/workflows/ci.yml"><img src="https://github.com/drylikov/NextGram/actions/workflows/ci.yml/badge.svg" alt="CI"></a>
 [![State-of-the-art Shitcode](https://img.shields.io/static/v1?label=State-of-the-art&message=Shitcode&color=7B5804)](https://github.com/drylikov/State_of_the_art_shitcode)
 
 This is a list of state-of-the-art shitcode principles your project should follow to call it a proper shitcode.
